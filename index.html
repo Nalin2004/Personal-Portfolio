@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nalin — Software Engineer & Frontend Developer based in Delhi. Building clean, performance-focused applications.">
+  <meta name="theme-color" content="#0B0D12">
+  <title>Nalin — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!--  NAVIGATION  -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Primary">
+      <button class="nav__toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li><a href="#about" class="nav__link" data-section="about">About</a></li>
+          <li><a href="#experience" class="nav__link" data-section="experience">Experience</a></li>
+          <li><a href="#projects" class="nav__link" data-section="projects">Projects</a></li>
+          <li><a href="#skills" class="nav__link" data-section="skills">Skills</a></li>
+          <li><a href="#contact" class="nav__link" data-section="contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!--  HERO  -->
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__shape hero__shape--1" data-parallax="0.04"></div>
+        <div class="hero__shape hero__shape--2" data-parallax="0.06"></div>
+        <div class="hero__shape hero__shape--3" data-parallax="0.03"></div>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="hero__eyebrow reveal" data-reveal>Available for opportunities</p>
+          <h1 class="hero__title reveal" data-reveal>
+            <span class="hero__name">Nalin</span>
+          </h1>
+          <p class="hero__role reveal" data-reveal>
+            Software Engineer <span class="hero__role-sep">/</span> Frontend Developer
+          </p>
+          <p class="hero__intro reveal" data-reveal>
+            Engineering student and developer based in Delhi. I build clean,
+            performance-focused applications that blend thoughtful design with solid engineering.
+          </p>
+          <div class="hero__actions reveal" data-reveal>
+            <a href="#projects" class="btn btn--primary">View Projects</a>
+            <a href="assets/Nalin_resume.pdf" class="btn btn--ghost" download>Download Resume</a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal" data-reveal data-parallax="0.02">
+          <div class="hero__frame">
+            <img
+              src="images/3.png"
+              alt="Portrait of Nalin"
+              class="hero__image"
+              decoding="sync"
+              fetchpriority="high"
+              onerror="this.parentElement.classList.add('hero__frame--fallback')"
+            >
+            <div class="hero__fallback" aria-hidden="true">N</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--  ABOUT  -->
+    <section class="section about" id="about">
+      <div class="container">
+        <header class="section__header reveal" data-reveal>
+          <p class="section__eyebrow">About</p>
+          <h2 class="section__title">Building with intention</h2>
+          <p class="section__desc">
+            I care about clarity in code, craft in interfaces, and shipping work that holds up under real use.
+          </p>
+        </header>
+
+        <div class="about__grid">
+          <article class="about__card reveal" data-reveal>
+            <h3>Focus</h3>
+            <p>Frontend engineering, interactive systems, and product-minded web applications with strong UX fundamentals.</p>
+          </article>
+          <article class="about__card reveal" data-reveal>
+            <h3>Approach</h3>
+            <p>Start with the problem, design the experience, then implement with performance, accessibility, and maintainability in mind.</p>
+          </article>
+          <article class="about__card reveal" data-reveal>
+            <h3>Based in</h3>
+            <p>Delhi, India — open to internships, freelance collaborations, and full-time opportunities.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!--  EXPERIENCE  -->
+    <section class="section experience" id="experience">
+      <div class="container">
+        <header class="section__header reveal" data-reveal>
+          <p class="section__eyebrow">Experience</p>
+          <h2 class="section__title">Path so far</h2>
+          <p class="section__desc">Work, education, and roles that shaped how I build.</p>
+        </header>
+
+        <div class="timeline">
+          <div class="timeline__line" aria-hidden="true"></div>
+
+          <article class="timeline__item reveal" data-reveal>
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <span>Sept 2023 – Present</span>
+                <span>Delhi, India</span>
+              </div>
+              <h3 class="timeline__title">B.Tech, Electronics &amp; Communication Engineering</h3>
+              <p class="timeline__org">Undergraduate</p>
+              <p class="timeline__body">
+                Studying engineering while sharpening development skills through hands-on projects,
+                problem solving, and technical exploration.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal" data-reveal>
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <span>June 2025 – Sept 2025</span>
+                <span>Noida, India</span>
+              </div>
+              <h3 class="timeline__title">Design &amp; Development Intern</h3>
+              <p class="timeline__org">Immersive Tech</p>
+              <p class="timeline__body">    
+                Contributed to immersive product work including rendering, texturing, and optimization —
+                bridging creative direction with technical delivery.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal" data-reveal>
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <span>Leadership</span>
+                <span>IEEE EDS</span>
+              </div>
+              <h3 class="timeline__title">Chairperson</h3>
+              <p class="timeline__org">IEEE Electron Devices Society</p>
+              <p class="timeline__body">
+                Leading engineers for college society events. Hosted workshops and seminars
+                to build engagement and technical productivity among students.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal" data-reveal>
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <span>Creative</span>
+                <span>Freelance</span>
+              </div>
+              <h3 class="timeline__title">Game Developer &amp; 3D Artist</h3>
+              <p class="timeline__org">Roblox Studio · Freelance</p>
+              <p class="timeline__body">
+                Building games and 3D assets — programming, modeling, and optimizing experiences
+                for different organizations as a part-time freelancer.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!--  PROJECTS  -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <header class="section__header reveal" data-reveal>
+          <p class="section__eyebrow">Projects</p>
+          <h2 class="section__title">Selected work</h2>
+          <p class="section__desc">
+            Product-minded builds across clinical data, 3D experiences, network visualization, and computer vision.
+          </p>
+        </header>
+
+        <div class="projects__list">
+          <!-- Project 1 -->
+          <article class="project reveal" data-reveal>
+            <div class="project__media">
+              <img
+                src="images/pj1.jpg"
+                alt="ClinIQ clinical data platform interface"
+                loading="lazy"
+                width="800"
+                height="500"
+                onerror="this.classList.add('is-missing')"
+              >
+            </div>
+            <div class="project__body">
+              <p class="project__label">Clinical data platform</p>
+              <h3 class="project__title">ClinIQ</h3>
+              <p class="project__desc">
+                Clinical trial data quality platform built as a polished JavaScript web app —
+                with a live deployment and practical product-style flow.
+              </p>
+              <ul class="project__tags">
+                <li>JavaScript</li>
+                <li>Vercel</li>
+                <li>Data Quality</li>
+              </ul>
+              <div class="project__actions">
+                <a class="btn btn--primary btn--sm" href="https://clin-iq-omega.vercel.app" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
+                <a class="btn btn--ghost btn--sm" href="https://github.com/Nalin2004/ClinIQ" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 (reversed) -->
+          <article class="project project--reverse reveal" data-reveal>
+            <div class="project__media">
+              <img
+                src="images/pj2.jpg"
+                alt="3D Vault interactive experience"
+                loading="lazy"
+                width="800"
+                height="500"
+                onerror="this.classList.add('is-missing')"
+              >
+            </div>
+            <div class="project__body">
+              <p class="project__label">3D portfolio experience</p>
+              <h3 class="project__title">3D Vault</h3>
+              <p class="project__desc">
+                A deployed JavaScript experience focused on 3D work, creative interfaces,
+                and visual polish — exploring spatial UI and immersive presentation.
+              </p>
+              <ul class="project__tags">
+                <li>JavaScript</li>
+                <li>3D</li>
+                <li>Vercel</li>
+              </ul>
+              <div class="project__actions">
+                <a class="btn btn--primary btn--sm" href="https://3d-vault.vercel.app" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
+                <a class="btn btn--ghost btn--sm" href="https://github.com/Nalin2004/3D-vault" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project reveal" data-reveal>
+            <div class="project__media">
+              <img
+                src="images/pj3.jpg"
+                alt="Network Topology Visualizer graph interface"
+                loading="lazy"
+                width="800"
+                height="500"
+                onerror="this.classList.add('is-missing')"
+              >
+            </div>
+            <div class="project__body">
+              <p class="project__label">Interactive visualizer</p>
+              <h3 class="project__title">Network Topology Visualizer</h3>
+              <p class="project__desc">
+                An interactive React and Cytoscape.js project for exploring node-based network layouts —
+                built to experiment with visual systems and graph interaction.
+              </p>
+              <ul class="project__tags">
+                <li>React</li>
+                <li>Cytoscape.js</li>
+                <li>Networks</li>
+              </ul>
+              <div class="project__actions">
+                <a class="btn btn--primary btn--sm" href="https://network-topology-visualizer-topaz.vercel.app/" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
+                <a class="btn btn--ghost btn--sm" href="https://github.com/Nalin2004/network-topology-visualizer" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 (reversed) -->
+          <article class="project project--reverse reveal" data-reveal>
+            <div class="project__media">
+              <img
+                src="images/pj4.jpg"
+                alt="Python computer vision projects"
+                loading="lazy"
+                width="800"
+                height="500"
+                onerror="this.classList.add('is-missing')"
+              >
+            </div>
+            <div class="project__body">
+              <p class="project__label">Computer vision</p>
+              <h3 class="project__title">Python CV Projects</h3>
+              <p class="project__desc">
+                Python-based computer vision projects focused on practical vision pipelines
+                and educational tooling — from detection to applied image processing.
+              </p>
+              <ul class="project__tags">
+                <li>Python</li>
+                <li>OpenCV</li>
+                <li>Computer Vision</li>
+              </ul>
+              <div class="project__actions">
+                <a class="btn btn--ghost btn--sm" href="https://github.com/Nalin2004/Echo-Edu" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <header class="section__header reveal" data-reveal>
+          <p class="section__eyebrow">Skills</p>
+          <h2 class="section__title">Tools &amp; technologies</h2>
+          <p class="section__desc">A focused stack I use to design, build, and ship.</p>
+        </header>
+
+        <div class="skills__grid">
+          <article class="skills__card reveal" data-reveal>
+            <h3 class="skills__heading">Programming Languages</h3>
+            <ul class="skills__pills">
+              <li class="pill">JavaScript</li>
+              <li class="pill">Python</li>
+              <li class="pill">SQL</li>
+              <li class="pill">Lua</li>
+              <li class="pill">CSS</li>
+            </ul>
+          </article>
+
+          <article class="skills__card reveal" data-reveal>
+            <h3 class="skills__heading">Frameworks / Libraries</h3>
+            <ul class="skills__pills">
+              <li class="pill">React.js</li>
+              <li class="pill">Vite</li>
+              <li class="pill">FastAPI</li>
+              <li class="pill">OpenCV</li>
+              <li class="pill">Pandas</li>
+              <li class="pill">NumPy</li>
+              <li class="pill">Cytoscape.js</li>
+            </ul>
+          </article>
+
+          <article class="skills__card reveal" data-reveal>
+            <h3 class="skills__heading">Tools</h3>
+            <ul class="skills__pills">
+              <li class="pill">Git</li>
+              <li class="pill">GitHub</li>
+              <li class="pill">Docker</li>
+              <li class="pill">Vercel</li>
+              <li class="pill">Render</li>
+              <li class="pill">Figma</li>
+              <li class="pill">Blender</li>
+            </ul>
+          </article>
+
+          <article class="skills__card reveal" data-reveal>
+            <h3 class="skills__heading">Core Technologies</h3>
+            <ul class="skills__pills">
+              <li class="pill">Web Development</li>
+              <li class="pill">Computer Vision</li>
+              <li class="pill">AI / ML</li>
+              <li class="pill">3D Modelling</li>
+              <li class="pill">Game Development</li>
+              <li class="pill">Augmented Reality</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section contact" id="contact">
+      <div class="container contact__inner reveal" data-reveal>
+        <p class="section__eyebrow">Contact</p>
+        <h2 class="section__title">Let’s work together</h2>
+        <p class="section__desc">
+          Open to internships, collaborations, and conversations about frontend engineering.
+        </p>
+
+        <a class="contact__email" href="mailto:nalinjajoria@gmail.com">nalinjajoria@gmail.com</a>
+
+        <div class="contact__links">
+          <a class="contact__link" href="https://github.com/Nalin2004" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg class="icon icon--lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a class="contact__link" href="https://www.linkedin.com/in/nalin013/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg class="icon icon--lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            <span>LinkedIn</span>
+          </a>
+          <a class="contact__link" href="assets/Nalin_resume.pdf" download>
+            <svg class="icon icon--lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Resume</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; <span id="year">2026</span> Nalin. All rights reserved.</p>
+      <button class="footer__top" id="back-to-top" type="button" aria-label="Back to top">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+        Back to top
+      </button>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
